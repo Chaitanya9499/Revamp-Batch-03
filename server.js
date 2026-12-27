@@ -13,7 +13,6 @@ const app = express();
 
 const PORT = process.env.PORT;
 const APP = process.env.APP;
-const PASS = "My Password";
 
 app.get('/' , (req, res) => {
 	log("Application has been hit")
