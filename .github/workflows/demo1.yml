@@ -1,12 +1,12 @@
 name: Demo pipeline 1
 
-on: 
+on:
   push:
     branches: ["main"]
 
 jobs:
   demo1:
-    runs-on: [self-hosted, WSL1]
+    runs-on: [self-hosted, Linux, X64, WSL1]
 
     steps:
       - name: Print a variable
